@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FestivalSystem.BusinessLogic/FestivalSystem.BusinessLogic.csproj" />
+  <Project Path="FestivalSystem.DataAccess/FestivalSystem.DataAccess.csproj" />
+  <Project Path="FestivalSystem.Model/FestivalSystem.Model.csproj" />
+  <Project Path="FestivalSystem.Presentation/FestivalSystem.Presentation.csproj" />
+</Solution>
